@@ -19,6 +19,7 @@ Claude hace todo: escribe, arma sobre la plantilla, revisa y entrega HTML + PDF.
 |---|---|---|
 | Presentación **animada** (HTML) | `templates/presentacion-animada.html` | `nucleo/presentaciones-animadas.md` |
 | Presentación **editable** (PowerPoint / Google Slides) | skill `pptx` o conector de Google Slides | `nucleo/presentaciones-editables.md` |
+| Praxis: **account review** o **propuesta técnica / comercial** (staffing, RFP, rate card) editable | `templates/editables/praxis-account-review.pptx` · `praxis-propuesta-tecnica.pptx` · `praxis-propuesta-comercial.pptx` | `praxis/references/plantillas-editables.md` |
 | Propuesta, documento largo | `templates/documento.html` | `references/documentos.md` |
 | One-pager, ficha de producto | `templates/one-pager.html` | `references/documentos.md` |
 | Carta, memo | `templates/carta.html` | `references/documentos.md` |
@@ -32,6 +33,7 @@ Antes de hacer cualquier presentación pregunta en una línea (con AskUserQuesti
 **¿La quieres animada (HTML que se presenta en el navegador; no se puede editar en PowerPoint) o editable (PowerPoint o Google Slides)?**
 - Animada → plantilla `presentacion-animada.html` de la marca (GT = estilo Redeban, fluXOne = presentación general, Praxis = editorial). Entrega HTML + PDF.
 - Editable → .pptx con la skill `pptx`, o Google Slides si el conector está conectado, con la identidad de `nucleo/presentaciones-editables.md`.
+- Editable de **Praxis** para account review o propuesta (técnica/comercial) → parte de las plantillas `.pptx` de `praxis/templates/editables/` y sigue `praxis/references/plantillas-editables.md`. No la rehagas desde cero.
 - `guia-presentaciones.md` (GT, fluXOne) es el método anterior de deck HTML por layouts; úsalo solo si piden un deck HTML a la medida que no encaje en la plantilla animada.
 
 Si no sabes la marca o la pieza, pregunta **una sola vez** y en una línea. Si piden algo fuera de la tabla (invitación, firma de correo), usa la pieza más cercana y avisa en una línea.

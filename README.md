@@ -16,6 +16,8 @@ Una sola skill, `praxis-marca`, para que cualquiera del equipo le pida a Claude 
 | Diagrama de flujo / proceso | ✓ | ✓ | ✓ |
 | Informe de estado + acta | ✓ | ✓ | ✓ |
 | Post para redes (cuadrado y vertical, PNG) | ✓ | ✓ | ✓ |
+| Account review (PowerPoint editable) | — | — | ✓ |
+| Propuesta técnica + comercial (PowerPoint editable) | — | — | ✓ |
 
 Antes de una presentación Claude pregunta si la quieres **animada** (HTML que se presenta en el navegador, no se edita en PowerPoint) o **editable** (PowerPoint o Google Slides).
 

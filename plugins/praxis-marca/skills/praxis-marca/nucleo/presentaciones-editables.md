@@ -4,6 +4,7 @@
 
 - **PowerPoint (.pptx):** carga la skill `pptx` y construye ahí. Si quieren llevarlo a Google Slides, el .pptx se sube a Drive y se abre con Slides.
 - **Google Slides directo:** solo si el conector de Google Slides/Drive está conectado; carga la skill `google-workspace` antes de crear el archivo. Si no está conectado, entrega el .pptx y dilo en una línea.
+- **Praxis:** para un account review o una propuesta técnica/comercial, usa las plantillas `.pptx` de `praxis/templates/editables/` (guía: `praxis/references/plantillas-editables.md`) en lugar de armar desde cero.
 - Estructura y textos: usa la misma historia de la plantilla animada de la marca (mismo orden de diapositivas) para que ambas versiones digan lo mismo.
 
 ## Identidad por marca (16:9)
